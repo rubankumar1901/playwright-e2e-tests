@@ -41,6 +41,6 @@ test("Should demo parallel execution 2", {tag: '@demo'}, async ({ page }, testIn
     await page.goto("https://katalon-demo-cura.herokuapp.com/");
 });
 
-test.only("Should demo Constant", async ({ page }, testInfo) => {
+test("Should demo Constant", async ({ page }, testInfo) => {
     console.log(`>> The value of the constant: ${JSON.stringify(constants.STATUSCODES)}`);
 });
