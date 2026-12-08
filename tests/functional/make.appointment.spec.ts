@@ -2,10 +2,15 @@ import { test, expect } from "@playwright/test";
 
 test.describe("Make Appointment", () => {
 
-  test.beforeEach("Login with valid credentials",async ({ page }) => {
+  test.beforeEach("Login with valid credentials",async ({ page },TestInfo) => {
+
+
+    // Get the URL from Config file
+    const envConfig = TestInfo.project.use as any;
+    await page.goto(envConfig.appURL);
 
     // Go to the home page
-    await page.goto("https://katalon-demo-cura.herokuapp.com/");
+    //await page.goto("https://katalon-demo-cura.herokuapp.com/");
     await expect(page.locator("h1")).toContainText("CURA Healthcare Service");
     await page.getByRole("link", { name: "Make Appointment" }).click();
 
