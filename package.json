@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test:functional": "npx playwright test --config=config/test.playwright.config.ts tests/functional/make.appointment.spec.ts --headed",
+    "test:dev": "npx playwright test --config=config/dev.playwright.config.ts tests/functional/make.appointment.spec.ts --headed",
     "demo:global": "npx playwright test tests/functional/Login.spec.ts",
     "demo:params": "npx playwright test tests/demo/params.make.aptmnt.spec.ts --headed",
     "demo:constants": "npx playwright test tests/demo/mytest.spec.ts",
